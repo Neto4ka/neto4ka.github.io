@@ -8,16 +8,6 @@ built with Jekyll and hosted on GitHub Pages: terminal-style UI,
 syntax-highlighted code blocks and an interactive network graph. Also contains
 ASCII art, code poetry, Perl poetry. No frameworks, no build step.
 
-## Contact
-
-Public channel on **Delta Chat**. Scan the QR code to join, or open the link —
-the page greets newcomers and opens the channel for app users.
-
-<img src="assets/deltachat-qr.svg" width="200" alt="Delta Chat channel invite QR code: deltachat.id/neto4ka">
-
-- **Channel:** [deltachat.id/neto4ka](https://deltachat.id/neto4ka)
-- **GitHub:** [@Neto4ka](https://github.com/Neto4ka)
-
 ## Features
 
 - **Jekyll + GitHub Pages** — push to `main`, the site rebuilds and deploys automatically.
