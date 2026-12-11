@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Neto4ka</title>
+    <link>https://neto4ka.github.io/</link>
+    <description>Manual RSS 2.0 feed.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 12 Dec 2026 01:57:00 +0300</lastBuildDate>
+    <ttl>60</ttl>
+
+    <atom:link href="https://neto4ka.github.io/feed.rss" rel="self" type="application/rss+xml"/>
+
+    <image>
+      <url>https://avatars.githubusercontent.com/u/329514560?v=4&amp;s=144</url>
+      <title>Neto4ka</title>
+      <link>https://neto4ka.github.io/</link>
+      <width>144</width>
+      <height>144</height>
+    </image>
+
+    <item>
+      <title>A solid 6/10 drama ruined by a cheap superhero finale</title>
+      <link>https://www.themoviedb.org/review/6ace164b797f07450ce77e31?language=en-US</link>
+      <guid isPermaLink="false">neto4ka-feed-2026-12-12-1</guid>
+      <pubDate>Sat, 12 Dec 2026 01:57:00 +0300</pubDate>
+      <dc:creator>Neto4ka</dc:creator>
+
+      <description><![CDATA[Review of Privileges on TMDB. A solid drama ruined by a cheap superhero finale in the last episode.]]></description>
+
+      <content:encoded><![CDATA[
+<p>Review of <i>Privileges</i> by tmdb61189100 on
+<a href="https://www.themoviedb.org/review/6ace164b797f07450ce77e31?language=en-US">The Movie Database (TMDB)</a>:</p>
+<blockquote>
+<p>Everything goes well until the paroled bellhop takes a dizzying leap from the balcony of a five-star hotel. Up to this point, the final sixth episode deserves praise. The protagonist, Adèle, played by Manon Bresch, is portrayed as a strong-willed girl caught in the grip of circumstances, haunted by the fear of violating her parole and ending up back behind bars. The tension is driven by subtle psychological friction and social inequality.</p>
+<p>But then, the show takes a sharp turn into implausible action. Adèle suddenly transforms into a sort of Ethan Hunt or Jason Bourne, pulling off stunts straight out of a cheap Hollywood blockbuster. It's a classic <i>deus ex machina</i>: instead of outsmarting the ruling elites with wit and cunning, she simply switches into superhero mode.</p>
+</blockquote>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>
