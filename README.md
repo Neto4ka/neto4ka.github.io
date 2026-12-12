@@ -20,6 +20,7 @@ ASCII art, code poetry, Perl poetry. No frameworks, no build step.
   simulation pauses off-screen.
 - **Accessible & responsive** — `prefers-reduced-motion` support, keyboard-focusable
   controls, `ResizeObserver`-based canvas resizing, Fullscreen API with a CSS fallback.
+- **RSS feed** — static manual RSS 2.0 feed at [`feed.rss`](feed.rss).
 - **Zero dependencies** — vanilla HTML / CSS / JS, nothing to install or bundle.
 
 ## Repository structure
@@ -29,27 +30,14 @@ ASCII art, code poetry, Perl poetry. No frameworks, no build step.
 | [`_config.yml`](_config.yml) | Jekyll configuration (theme, title, description) |
 | [`index.md`](index.md) | Main page: layout, content and styles |
 | [`_includes/graph.html`](_includes/graph.html) | Network graph: markup, styles and JavaScript |
+| [`feed.rss`](feed.rss) | Manual RSS 2.0 feed |
 | [`LICENSE`](LICENSE) | GNU General Public License v3.0 |
 
-## Getting started
+## RSS
 
-```bash
-gem install jekyll jekyll-theme-hacker
-jekyll serve
-# → http://localhost:4000
-```
+| Feed | URL | Format | Maintenance |
+| --- | --- | --- | --- |
+| RSS | https://neto4ka.github.io/feed.rss | RSS 2.0 / UTF-8 | Manual |
 
-## Deployment
 
-Every push to `main` triggers a GitHub Pages build. See the
-[deployments](https://github.com/Neto4ka/neto4ka.github.io/deployments) for build history.
 
-## Contributing
-
-Issues and pull requests are welcome.
-
-## License
-
-Copyright (C) 2026 Neto4ka. Licensed under the
-[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0).
-See [LICENSE](LICENSE).
