@@ -5,7 +5,7 @@
 Source of **[neto4ka.github.io](https://neto4ka.github.io/)** — a static site
 built with Jekyll and hosted on GitHub Pages: terminal-style UI,
 syntax-highlighted code blocks and an interactive network graph. Also contains
-ASCII art, code poetry, Perl poetry. No frameworks, no build step.
+ASCII art, code poetry, Perl poetry.
 
 ## Features
 
@@ -20,7 +20,7 @@ ASCII art, code poetry, Perl poetry. No frameworks, no build step.
   simulation pauses off-screen.
 - **Accessible & responsive** — `prefers-reduced-motion` support, keyboard-focusable
   controls, `ResizeObserver`-based canvas resizing, Fullscreen API with a CSS fallback.
-- **Zero dependencies** — vanilla HTML / CSS / JS, nothing to install or bundle.
+- **Vanilla runtime** — the served site is plain HTML, CSS and JS; no React, no bundler, no WASM.
 
 ## Repository structure
 
