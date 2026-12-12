@@ -30,6 +30,7 @@ ASCII art, code poetry, Perl poetry. No frameworks, no build step.
 | [`_config.yml`](_config.yml) | Jekyll configuration (theme, title, description) |
 | [`index.md`](index.md) | Main page: layout, content and styles |
 | [`_includes/graph.html`](_includes/graph.html) | Network graph: markup, styles and JavaScript |
+| [`feed.rss`](feed.rss) | Manual RSS 2.0 feed, available at https://neto4ka.github.io/feed.rss |
 | [`LICENSE`](LICENSE) | GNU General Public License v3.0 |
 
 ## Getting started
