@@ -20,7 +20,6 @@ ASCII art, code poetry, Perl poetry. No frameworks, no build step.
   simulation pauses off-screen.
 - **Accessible & responsive** — `prefers-reduced-motion` support, keyboard-focusable
   controls, `ResizeObserver`-based canvas resizing, Fullscreen API with a CSS fallback.
-- **RSS feed** — static manual RSS 2.0 feed: https://neto4ka.github.io/feed.rss
 - **Zero dependencies** — vanilla HTML / CSS / JS, nothing to install or bundle.
 
 ## Repository structure
