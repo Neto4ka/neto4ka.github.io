@@ -8,7 +8,7 @@
     <link>https://neto4ka.github.io/</link>
     <description>Manual RSS 2.0 feed.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:41:00 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0300</lastBuildDate>
     <ttl>60</ttl>
 
     <atom:link href="https://neto4ka.github.io/feed.rss" rel="self" type="application/rss+xml"/>
@@ -20,6 +20,30 @@
       <width>144</width>
       <height>144</height>
     </image>
+
+    <item>
+      <title>Reductions 1.0.0 is out</title>
+      <link>https://github.com/Neto4ka/REDUCTIONS/releases/tag/v1.0.0</link>
+      <guid isPermaLink="false">neto4ka-feed-2026-12-15-1</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0300</pubDate>
+      <dc:creator>Neto4ka</dc:creator>
+
+      <description><![CDATA[Release notes and feedback from Trevor Wishart.]]></description>
+
+      <content:encoded><![CDATA[
+<p>Reductions 1.0.0 is out. The scientific part still needs work, and I plan to revisit the code before spring.</p>
+<p>The F-Droid request was closed because the project is less than three months old. I did not know about that rule, so the merge is postponed until spring.</p>
+<p>I also received a kind email from Trevor Wishart. I really appreciate the response and will keep such feedback here, in the feed.</p>
+<blockquote>
+<p><i>Dear Netochka<br />
+Your project sounds fascinating.<br />
+Glad my "Audible Design" book inspired you.<br />
+All the best<br />
+TREVOR WISHART</i></p>
+</blockquote>
+<p>The Audible Design album by Trevor Wishart is available on <a href="https://icrdistribution.bandcamp.com/album/audible-design-1">Bandcamp</a>.</p>
+]]></content:encoded>
+    </item>
 
     <item>
       <title>Review of Privileges</title>
