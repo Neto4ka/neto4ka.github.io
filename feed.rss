@@ -4,7 +4,7 @@
      xmlns:dc="http://purl.org/dc/elements/1.1/"
      xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Nameless Nobody</title>
+    <title>Netochka Nezvanova</title>
     <link>https://neto4ka.github.io/</link>
     <description>Manual RSS 2.0 feed.</description>
     <language>en</language>
@@ -15,7 +15,7 @@
 
     <image>
       <url>https://neto4ka.github.io/media/feed-avatar.png</url>
-      <title>Nameless Nobody</title>
+      <title>Netochka Nezvanova</title>
       <link>https://neto4ka.github.io/</link>
       <width>144</width>
       <height>144</height>
