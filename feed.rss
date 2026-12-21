@@ -31,7 +31,7 @@
       <description><![CDATA[An experimental VOICE button has been added to REDUCTIONS. A synthetic choir runs non-stop alongside the 100-composer stream.]]></description>
 
       <content:encoded><![CDATA[
-<p>An experimental branch has been committed: <a href="https://github.com/Neto4ka/REDUCTIONS/blob/main/app/src/main/assets/REDUCTIONS_experimental.html">REDUCTIONS_experimental.html</a>. It introduces a <b>VOICE</b> button — a single toggle that runs a synthetic choir non-stop alongside the 100-composer stream.</p>
+<p>An experimental branch has been committed: It introduces a <b>VOICE</b> button — a single toggle that runs a synthetic choir non-stop alongside the 100-composer stream.</p>
 <p>The choir lives on a third audio bus: glottal source → formant tract → breath, in the lineage of Berio/Berberian, Cage's <i>Aria</i>, Galás, Björk's <i>Medúlla</i> and Hiller's computer speech. One press turns it on, another press turns it off. The electronics duck underneath — never to full zero.</p>
 <p>Persona casting is driven by the <b>family</b> of the current composer block. Eight dialects: spectral, time, pitch, space, chance, concept, voice, silence. Berio, Cage, Björk and Hiller have documented overrides on top. The voice becomes a commentary on the reduction rather than an overlay.</p>
 <p>The UI has been stripped down: no telemetry band, no cast chips, no legend, no scrub rail. One button, one casting select, three sliders. The signal strip stays blind while nothing plays and only wakes with the stream.</p>
