@@ -8,7 +8,7 @@
     <link>https://neto4ka.github.io/</link>
     <description>Manual RSS 2.0 feed.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 22 Dec 2026 18:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:07:00 +0300</lastBuildDate>
     <ttl>60</ttl>
 
     <atom:link href="https://neto4ka.github.io/feed.rss" rel="self" type="application/rss+xml"/>
@@ -20,6 +20,22 @@
       <width>144</width>
       <height>144</height>
     </image>
+
+    <item>
+      <title>Reductions 1.1.0 is out</title>
+      <link>https://github.com/Neto4ka/REDUCTIONS/releases/tag/v1.1.0</link>
+      <guid isPermaLink="false">neto4ka-feed-2026-12-22-2</guid>
+      <pubDate>Tue, 22 Dec 2026 15:07:00 +0300</pubDate>
+      <dc:creator>Neto4ka</dc:creator>
+
+      <description><![CDATA[Reductions 1.1.0 is out: the VOICE choir and the Möbius swarm animation.]]></description>
+
+      <content:encoded><![CDATA[
+<p>Reductions 1.1.0 is out. It includes the non-stop VOICE choir and the Möbius swarm animation.</p>
+<p>The release APK is now signed with a release key. v1.0.0 was a debug build, so it has to be uninstalled before installing 1.1.0.</p>
+<p><a href="https://github.com/Neto4ka/REDUCTIONS/releases/tag/v1.1.0">Release notes and download</a>.</p>
+]]></content:encoded>
+    </item>
 
     <item>
       <title>VOICE · experimental fork of REDUCTIONS</title>
