@@ -32,8 +32,6 @@
 
       <content:encoded><![CDATA[
 <p>Reductions 1.1.0 is out. It includes the non-stop VOICE choir and the Möbius swarm animation.</p>
-<p>The release APK is now signed with a release key. v1.0.0 was a debug build, so it has to be uninstalled before installing 1.1.0.</p>
-<p><a href="https://github.com/Neto4ka/REDUCTIONS/releases/tag/v1.1.0">Release notes and download</a>.</p>
 ]]></content:encoded>
     </item>
 
